@@ -34,7 +34,7 @@ The Excel workbook is available in this repository.
 
 ## Dashboard Preview
 
-![Bike Sales Dashboard](Bike-Sales-Dashboard.png)
+![Bike Sales Dashboard](Bike%20Sales%20Dashboard%20.png)
 
 ## Author
 Rupa Mahato
