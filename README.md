@@ -32,5 +32,9 @@ This project focuses on analyzing bike sales and customer purchasing patterns us
 ## Project File
 The Excel workbook is available in this repository.
 
+## Dashboard Preview
+
+![Bike Sales Dashboard](Bike-Sales-Dashboard.png)
+
 ## Author
 Rupa Mahato
